@@ -1,1 +1,3 @@
-todo
+CategoryManager 2 no longer depends on the SOGo-Connector: It now works on SOGo-CardDAV books and also on local Thunderbird address books. The SOGo-Connector is only needed for synchronization(*).
+
+(*) Since the author of the CategoryManager is unhappy with the synchronization performance of the SOGo-Connector, it is planned to integrate an CardDAV sync option, which is independent of the SOGo-Connector.
