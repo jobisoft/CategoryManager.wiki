@@ -1,3 +1,8 @@
-CategoryManager 2 no longer depends on the SOGo-Connector: It now works on SOGo-CardDAV books and also on local Thunderbird address books. The SOGo-Connector is only needed for synchronization(*).
+CategoryManager 2 no longer depends on the SOGo-Connector: It now works on SOGo-CardDAV books and also on local Thunderbird address books. The SOGo-Connector is only needed to synchronize categories with a remote CardDAV server.
 
-(*) Since the author of the CategoryManager is unhappy with the synchronization performance of the SOGo-Connector, it is planned to integrate an CardDAV sync option, which is independent of the SOGo-Connector.
+New features:
+* export of vCards of category members (or all contacts)
+* import of vCards into a category (or simply into the address book)
+
+Bugfixes:
+* lots of
