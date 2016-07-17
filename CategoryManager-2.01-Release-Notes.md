@@ -6,3 +6,5 @@ New features:
 
 Bugfixes:
 * lots of
+
+*Note:* The translations for FR and ES are incomplete. Help is appreciated!
