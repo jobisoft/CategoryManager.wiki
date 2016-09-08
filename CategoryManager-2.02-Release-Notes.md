@@ -5,4 +5,4 @@ CategoryManager 2 no longer depends on the SOGo-Connector: It now works on SOGo-
 
 *Note:* The translations for FR and ES are incomplete. Help is appreciated!
 
-If you have question, check out the [F.A.Q section](https://github.com/jobisoft/CategoryManager/wiki/F.A.Q.)!
+**Questions? Check out the [F.A.Q section](https://github.com/jobisoft/CategoryManager/wiki/F.A.Q.)!**
