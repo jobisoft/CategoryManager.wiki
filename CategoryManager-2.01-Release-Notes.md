@@ -6,4 +6,4 @@ CategoryManager 2 no longer depends on the SOGo-Connector: It now works on SOGo-
 
 *Note:* The translations for FR and ES are incomplete. Help is appreciated!
 
-***Note:* Version 2.01 messed up the "Create new contact" dialog and creates two contacts instead of one. This is beeing worked on.**
+**Questions? Check out the [F.A.Q section](https://github.com/jobisoft/CategoryManager/wiki/F.A.Q.)!**
