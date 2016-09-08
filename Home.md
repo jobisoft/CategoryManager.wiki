@@ -1,3 +1,3 @@
-Welcome to the CategoryManager wiki!
+Welcome to the Category Manager wiki!
 
-[Here](https://github.com/jobisoft/CategoryManager/issues?q=is%3Aissue+is%3Aclosed+label%3Aquestion) you can find answers to common questions about how the Category Manager can be used.
+Here you can find release notes for the latest versions of the Category Manager and a F.A.Q section.
