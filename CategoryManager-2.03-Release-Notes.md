@@ -8,3 +8,5 @@ New features:
 * import of vCards into a category (or simply into the address book)
 
 *Note:* The translations for FR and ES are incomplete. Help is appreciated!
+
+**Questions? Check out the [F.A.Q section](https://github.com/jobisoft/CategoryManager/wiki/F.A.Q.)!**
