@@ -10,9 +10,9 @@ The most important feature of this Add-On is to use categories as contact groups
 
 The Add-On also adds a couple of functions to the thunderbird address book, to create and manage categories. They are described in detail in the following pages:
 
-* Manage categories from within the address book.
-* Access categories via the contact sidebar.
-* Manage categories in the contact edit dialog.
+* Manage categories from within the address book
+* Manage categories in the contact edit dialog
+* Access categories via the contact sidebar
 
 # How to install?
 
