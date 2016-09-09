@@ -22,7 +22,7 @@ This Add-On only works with Mozilla Thunderbird and there are three options to g
 * Build your own package from the source   
 * Link the source directly to your Thundebird profile
 
-The last two options allow to use the latest beta, which might include unreleased bugfixes. All three options are explained in detail [here](https://github.com/jobisoft/CategoryManager/blob/master/INSTALL.md).
+The last two options allow to use the latest beta, which might include unreleased bugfixes. However, the second option will not automatically update the Add-On to the latest version, if a new one is released. All three options are explained in detail [here](https://github.com/jobisoft/CategoryManager/blob/master/INSTALL.md).
 
 # Still have questions?
 
