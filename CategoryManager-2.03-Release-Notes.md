@@ -4,8 +4,8 @@ CategoryManager 2 no longer depends on the SOGo-Connector: It now works on SOGo-
 * fix rename/add category dialog not working on some Mac
 
 New features:
-* export of vCards of category members (or all contacts)
-* import of vCards into a category (or simply into the address book)
+* CSV export of category members (or all contacts)
+* CSV import into a category (or simply into the address book)
 
 *Note:* The translations for FR and ES are incomplete. Help is appreciated!
 
