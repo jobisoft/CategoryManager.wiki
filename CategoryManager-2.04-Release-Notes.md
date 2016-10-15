@@ -1,6 +1,6 @@
 CategoryManager 2 no longer depends on the SOGo-Connector: It now works on SOGo-CardDAV books and also on local Thunderbird address books. The SOGo-Connector is only needed to synchronize categories with a remote CardDAV server and does not need to be installed, if syncronization is not needed.
 * fix import/export wizard
-* skip members of category without email-address, if adding them via F9 contact side bar
+* skip contacts without primary or secondary email-address, if adding them via F9 contact side bar
 
 *Note:* The translations for FR and ES are incomplete. Help is appreciated!
 
